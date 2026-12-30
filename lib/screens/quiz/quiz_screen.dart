@@ -4,7 +4,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/theme/app_theme.dart';
 import '../../data/vocabulary_data.dart';
 import '../../models/quiz_model.dart';
-import '../../models/vocabulary_model.dart';
 import '../../providers/app_providers.dart';
 
 class QuizScreen extends ConsumerStatefulWidget {

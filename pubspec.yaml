@@ -24,7 +24,7 @@ dependencies:
 
   # Speech & Audio
   flutter_tts: ^4.0.2
-  speech_to_text: ^6.6.2
+  speech_to_text: ^7.5.0
   permission_handler: ^11.3.1
 
   # Notifications & Networking
