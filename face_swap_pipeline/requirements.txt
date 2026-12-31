@@ -1,0 +1,17 @@
+# Core face analysis & swapping
+numpy>=1.26.0,<2.0.0
+opencv-python>=4.10.0
+pillow>=10.4.0
+tqdm>=4.66.0
+insightface>=0.7.3
+
+# Choose ONE ONNX Runtime backend:
+# - NVIDIA GPU (recommended): onnxruntime-gpu>=1.18.0
+# - Windows AMD/Intel GPU:    onnxruntime-directml>=1.18.0
+# - CPU only:                 onnxruntime>=1.18.0
+onnxruntime>=1.18.0
+
+# Optional face restoration (for sharper eyes & skin texture)
+# gfpgan>=1.3.8
+# torch>=2.2.0
+# torchvision>=0.17.0
